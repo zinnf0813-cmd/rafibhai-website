@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAFI BHAI.COM</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#090909;color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#171717;padding:25px 12px;
+ text-align:center;border-bottom:2px solid red;
+}
+header h1{color:#ff2525;font-size:30px}
+header p{color:#ccc}
+.container{padding:18px;max-width:550px;margin:auto}
+h2{color:#ff3030;text-align:center}
+.card{
+ background:#191919;padding:17px;margin:13px 0;
+ border:1px solid #383838;border-radius:12px;
+}
+.price{
+ display:flex;justify-content:space-between;
+ padding:13px 3px;border-bottom:1px solid #333;
+ font-size:17px;
+}
+.price b{color:#00e676}
+.order{
+ display:block;text-align:center;
+ background:#e90020;color:white;
+ padding:15px;border-radius:9px;
+ text-decoration:none;font-weight:bold;
+ margin-top:18px;
+}
+footer{text-align:center;color:#999;padding:25px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🔥 RAFI BHAI 🔥</h1>
+<p>OFFICIAL GLORY SELL WEBSITE</p>
+<p>Fast • Safe • Trusted Service</p>
+</header>
+
+<div class="container">
+
+<h2>🔴 VIP GUILD GLORY SELL 🔴</h2>
+
+<div class="card">
+<div class="price"><span>৪ টা BOT</span><b>১৪০ টাকা</b></div>
+<div class="price"><span>৮ টা BOT</span><b>২৮০ টাকা</b></div>
+<div class="price"><span>১২ টা BOT</span><b>৩৭০ টাকা</b></div>
+<div class="price"><span>১৬ টা BOT</span><b>৪৫০ টাকা</b></div>
+<div class="price"><span>২০ টা BOT</span><b>৫৫০ টাকা</b></div>
+<div class="price"><span>৪০ টা BOT</span><b>১৩০০ টাকা</b></div>
+</div>
+
+<div class="card">
+<h2>💎 OUR SERVICE</h2>
+<p>✅ Fast Delivery</p>
+<p>✅ Trusted Service</p>
+<p>✅ Customer Support</p>
+<p>✅ Affordable Price</p>
+</div>
+
+<div class="card">
+<h2>📞 CONTACT US</h2>
+<p>যেকোনো অর্ডার করতে আমাদের সাথে যোগাযোগ করুন।</p>
+<a class="order" href="https://wa.me/8801XXXXXXXXX">
+ORDER ON WHATSAPP
+</a>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 RAFI BHAI.COM</p>
+<p>ALL RIGHTS RESERVED</p>
+</footer>
+
+</body>
+</html>
